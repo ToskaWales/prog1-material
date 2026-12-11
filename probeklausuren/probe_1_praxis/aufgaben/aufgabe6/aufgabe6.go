@@ -1,5 +1,7 @@
 package aufgabe6
 
+import "slices"
+
 /*
 AUFGABENSTELLUNG: Vervollständigen Sie die hier definierte Funktion.
 MAX. PUNKTE: 10
@@ -14,6 +16,15 @@ MAX. PUNKTE: 10
 // Die Elemente aus l1 kommen vor denen aus l2 in der Ergebnisliste vor.
 func SymmetricDifference(l1, l2 []int) []int {
 	result := []int{}
-	// TODO
+	for i := range l1 {
+		if !slices.Contains(l2, l1[i]) {
+			result = append(result, l1[i])
+		}
+	}
+	for i := range l2 {
+		if !slices.Contains(l1, l2[i]) {
+			result = append(result, l2[i])
+		}
+	}
 	return result
 }
