@@ -10,7 +10,6 @@ package aufgabe2
 // gleicher Zeichen durch ein einzelnes dieser Zeichen ersetzt wird.
 // Alle anderen Zeichen sollen unverändert bleiben.
 func CollapseRepeats(s string) string {
-	result := ""
-	// TODO
+	result := " "
 	return result
 }
