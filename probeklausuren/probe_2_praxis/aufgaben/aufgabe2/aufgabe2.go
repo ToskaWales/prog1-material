@@ -1,5 +1,7 @@
 package aufgabe2
 
+import "unicode"
+
 /* AUFGABENSTELLUNG: Vervollständigen Sie unten stehende Funktion.
  * ERREICHBARE PUNKTE: 10
  * BEWERTUNG:
@@ -10,6 +12,10 @@ package aufgabe2
 // Alle anderen Zeichen sollen unverändert bleiben.
 func FilterDigits(s string) string {
 	result := ""
-	// TODO
+	for i := range s {
+		if unicode.IsLetter(rune(s[i])) {
+			result += string(s[i])
+		}
+	}
 	return result
 }

@@ -8,6 +8,13 @@ package aufgabe3
 // CountSquares erwartet eine Liste von Zahlen.
 // CountSquares liefert die Anzahl der Quadratzahlen in der Liste.
 func CountSquares(list []int) int {
-	// TODO
-	return 0
+	counter := 0
+	for i := range list {
+		for j := 0; j < 10; j++ {
+			if j*j == list[i] {
+				counter++
+			}
+		}
+	}
+	return counter
 }

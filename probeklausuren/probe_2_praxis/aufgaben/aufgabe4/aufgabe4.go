@@ -15,6 +15,25 @@ package aufgabe4
 // Für leere Listen soll für die Berechnung ggf. 0 verwendet werden.
 func ElementSums(l1, l2 []int) []int {
 	result := []int{}
-	// TODO
+	longer := l1
+	shorter := l2
+	lastint := shorter[len(shorter)-1]
+
+	if len(l1) < len(l2) {
+		shorter = l1
+		longer = l2
+	}
+
+	for i := range shorter {
+		result = append(result, longer[i]+shorter[i])
+	}
+
+	if len(longer) != len(shorter) {
+		for i := len(shorter); i < len(longer); i++ {
+			rest := longer[i] + lastint
+			result = append(result, rest)
+		}
+	}
+
 	return result
 }

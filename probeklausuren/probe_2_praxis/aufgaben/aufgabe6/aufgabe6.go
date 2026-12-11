@@ -13,6 +13,14 @@ package aufgabe6
 // ins Ergebnis übertragen werden.
 func DuplicateSinglets(list []int) []int {
 	result := []int{}
-	// TODO
+	for i := 0; i < len(list); i++ {
+		if list[i] == list[i+1] {
+			result = append(result, list[i])
+		}
+		if list[i] != list[i+1] {
+			result = append(result, list[i])
+			result = append(result, list[i])
+		}
+	}
 	return result
 }

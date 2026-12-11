@@ -10,7 +10,12 @@ package aufgabe5
 // de und ersetzt dessen En-Wert mit dem gegebenen en.
 // Gibt es mehrere solche Einträge, soll nur der erste ersetzt werden.
 func ReplaceEn(dict []Entry, de, en string) {
-	// TODO
+	for i := range dict {
+		if dict[i].De == de {
+			dict[i].En = en
+			break
+		}
+	}
 }
 
 // Entry repräsentiert einen Eintrag in einem Wörterbuch
